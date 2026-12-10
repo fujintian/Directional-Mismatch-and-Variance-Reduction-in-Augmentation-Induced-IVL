@@ -1,0 +1,69 @@
+{
+  "seed": 42,
+  "n_samples": 2048,
+  "kernel_dim": -1,
+  "n_experiments": 32,
+  "baseline_n_experiments": 20,
+  "sweep_samples": 8,
+  "theta": 0.0,
+  "methods": [
+    "ERM",
+    "DA+ERM",
+    "DA+MC-ERM",
+    "DA+IVL-Fixed",
+    "DA+IVL-MC2-Fixed",
+    "DA+IVL-AMC2-Fixed",
+    "DA+IVL-MC5-Fixed",
+    "DA+IVL-MC10-Fixed",
+    "DA+IVL-AMC5-Fixed",
+    "DA+IVL-AMC10-Fixed",
+    "DA+IV"
+  ],
+  "baseline_methods": [
+    "ERM",
+    "DA+ERM",
+    "DA+MC-ERM",
+    "DA+IVL-CV",
+    "DA+IVL-Fixed",
+    "DA+IVL-LCV",
+    "DA+IVL-CC",
+    "DA+IVL-MC2-Fixed",
+    "DA+IVL-AMC2-Fixed",
+    "DA+IVL-MC5-Fixed",
+    "DA+IVL-AMC5-Fixed",
+    "DA+IVL-MC10-Fixed",
+    "DA+IVL-AMC10-Fixed",
+    "DA+IV",
+    "DA+AR-CV",
+    "DA+DRIG-CV",
+    "DA+SpecDec-CV",
+    "L1Janzing",
+    "L2Janzing",
+    "Kania&Wit"
+  ],
+  "optional_baseline_methods": [
+    "IRM",
+    "ICP",
+    "DRO",
+    "RICE",
+    "V-REx",
+    "MM-REx"
+  ],
+  "mc_values": [
+    1,
+    2,
+    3,
+    5,
+    10,
+    20
+  ],
+  "mc_n_experiments": 20,
+  "sample_sizes": [
+    256,
+    512,
+    1024,
+    2048
+  ],
+  "sample_size_n_experiments": 20,
+  "clean_output": true
+}

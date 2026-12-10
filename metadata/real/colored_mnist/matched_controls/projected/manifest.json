@@ -1,0 +1,26 @@
+{
+  "repo": "C:\\Users\\jintian\\causal-data-augmentation",
+  "loss": "projected",
+  "out": "C:\\Users\\jintian\\causal-data-augmentation\\artifacts\\paper_revision_v2\\controls\\projected",
+  "seeds": 10,
+  "n": 5000,
+  "epochs": 40,
+  "budgets": [
+    1,
+    2,
+    5,
+    10
+  ],
+  "alpha": 0.1,
+  "lr": 0.001,
+  "batch": 128,
+  "torch": "2.7.1+cu128",
+  "device": "cuda",
+  "test_seed": 42,
+  "seed_start": 42,
+  "pairing": "Beta: p -> 2-p for b,c,s; h -> -h. Lognormal: log(p) -> -log(p).",
+  "code_sha256": "bfbb779a42f32a46ab55f1b6ab77be2f7ec3819f07bab34a7458fac8f1f0e458",
+  "src/regressors/ivl.py": "16d35b471d33d4c26ad79482cf8704a76891f1e37983cd2ad8745bbc9de1af81",
+  "src/data_augmentors/real/cmnist.py": "173d3f47156410f732f254de1093384113303d29e3829665262c881cecb56e30",
+  "src/sem/real/cmnist.py": "c5edbfa13d3e0ecaf7c16f03e20600f332aed235251f8755b513e06e0dfe2b11"
+}

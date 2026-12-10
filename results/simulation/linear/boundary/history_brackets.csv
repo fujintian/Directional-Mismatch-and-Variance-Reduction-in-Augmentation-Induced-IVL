@@ -1,0 +1,4 @@
+﻿candidate,baseline,lower_deg,upper_deg,width_deg,delta_lower,delta_upper,estimate_deg,estimate_definition,transition,status,global_root_count_certified,statistical_confidence_interval
+DA+IVL-Fixed,DA+ERM,25.714285714285715,38.571428571428569,12.857142857142854,-0.021082413721723082,0.013174443449508287,32.142857142857139,bracket_midpoint,IVL_to_baseline,needs_refinement,False,False
+DA+IVL-MC10-Fixed,DA+ERM,25.714285714285715,38.571428571428569,12.857142857142854,-0.025131092526001705,0.0061142039274645968,32.142857142857139,bracket_midpoint,IVL_to_baseline,needs_refinement,False,False
+DA+IVL-AMC10-Fixed,DA+ERM,25.714285714285715,38.571428571428569,12.857142857142854,-0.02420657761527753,0.0074634240153562213,32.142857142857139,bracket_midpoint,IVL_to_baseline,needs_refinement,False,False

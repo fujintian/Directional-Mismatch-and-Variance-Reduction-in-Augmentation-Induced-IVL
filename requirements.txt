@@ -1,0 +1,21 @@
+# Standalone dependencies for the TKDE experiments and plotting.
+# Python 3.12 was checked locally. The historical boundary run used Python 3.10.
+
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+scikit-learn==1.5.1
+matplotlib==3.8.4
+seaborn==0.13.2
+PyYAML==6.0.2
+loguru==0.5.3
+enlighten==1.12.4
+munch==4.0.0
+cvxpy==1.5.3
+fsspec==2026.7.0
+Pillow==12.3.0
+
+# Existing experiment manifests use torch 2.7.1+cu128.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.7.1+cu128
+torchvision==0.22.1+cu128

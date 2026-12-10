@@ -1,0 +1,50 @@
+{
+  "created_at": "2026-10-30T00:00:29.302134+00:00",
+  "seed": 42,
+  "num_seeds": 10,
+  "n_samples": 5000,
+  "test_samples": 10000,
+  "methods": [
+    "ERM",
+    "DA+ERM",
+    "DA+IVL-CV",
+    "DA+IVL-Fixed",
+    "DA+IVL-MC2-Fixed",
+    "DA+IVL-AMC2-Fixed",
+    "DA+IVL-MC5-Fixed",
+    "DA+IVL-AMC5-Fixed",
+    "DA+IVL-MC10-Fixed",
+    "DA+IVL-AMC10-Fixed",
+    "DA+IV",
+    "DA+Anchor-CV",
+    "IRM",
+    "V-REx",
+    "MM-REx",
+    "RICE",
+    "DRO"
+  ],
+  "augmentations": [
+    "jitter"
+  ],
+  "run_direction_sweep": true,
+  "direction_thetas": [
+    0.0,
+    0.3926990817,
+    0.7853981634,
+    1.1780972451,
+    1.5707963268
+  ],
+  "direction_repeats": 10,
+  "direction_safe_augmentation": "jitter",
+  "direction_unsafe_scale": 0.5,
+  "direction_methods": [
+    "ERM",
+    "DA+ERM",
+    "DA+IVL-Fixed",
+    "DA+IVL-MC5-Fixed",
+    "DA+IVL-AMC5-Fixed",
+    "DA+IV"
+  ],
+  "direction_definition": "mix = sin(theta)^2 between jitter augmentation and a perturbation along the true causal direction.",
+  "metric": "nCER against noisy labels; int_accuracy against the causal MNIST label"
+}

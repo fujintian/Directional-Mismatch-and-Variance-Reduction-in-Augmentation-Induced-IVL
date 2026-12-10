@@ -1,0 +1,9 @@
+{
+  "datasets": 30,
+  "draws": 100,
+  "n": 256,
+  "d": 8,
+  "alpha": 0.1,
+  "protocol": "new controlled SEM; not the original 32-dimensional benchmark",
+  "V_odd": "second moment, exact mean zero by symmetric law; finite-draw estimate"
+}

@@ -1,0 +1,84 @@
+linear_simulation:
+  seed: 42
+  n_samples: 2048
+  kernel_dim: -1
+  n_experiments: 32
+  sweep_samples: 8
+  theta: 0.0
+  run_kappa_sweep: true
+  run_gamma_sweep: true
+  run_alpha_sweep: true
+  run_direction_sweep: true
+  run_baseline_experiment: true
+  baseline_n_experiments: 20
+  run_mc_ablation: true
+  mc_values:
+  - 1
+  - 2
+  - 3
+  - 5
+  - 10
+  - 20
+  mc_n_experiments: 20
+  run_sample_size_sweep: true
+  sample_sizes:
+  - 256
+  - 512
+  - 1024
+  - 2048
+  sample_size_n_experiments: 20
+  output_dir: repro_outputs/linear
+  save_legacy_artifacts: false
+  clean_output: false
+  methods:
+  - ERM
+  - DA+ERM
+  - DA+MC-ERM
+  - DA+IVL-Fixed
+  - DA+IVL-MC2-Fixed
+  - DA+IVL-AMC2-Fixed
+  - DA+IVL-MC5-Fixed
+  - DA+IVL-MC10-Fixed
+  - DA+IVL-AMC5-Fixed
+  - DA+IVL-AMC10-Fixed
+  - DA+IV
+  baseline_methods:
+  - ERM
+  - DA+ERM
+  - DA+MC-ERM
+  - DA+IVL-CV
+  - DA+IVL-Fixed
+  - DA+IVL-LCV
+  - DA+IVL-CC
+  - DA+IVL-MC2-Fixed
+  - DA+IVL-AMC2-Fixed
+  - DA+IVL-MC5-Fixed
+  - DA+IVL-AMC5-Fixed
+  - DA+IVL-MC10-Fixed
+  - DA+IVL-AMC10-Fixed
+  - DA+IV
+  - DA+AR-CV
+  - DA+DRIG-CV
+  - DA+SpecDec-CV
+  - L1Janzing
+  - L2Janzing
+  - Kania&Wit
+  optional_baseline_methods:
+  - IRM
+  - ICP
+  - DRO
+  - RICE
+  - V-REx
+  - MM-REx
+  augmentations:
+  - translate
+hyperparameters:
+  sgd:
+    lr: 0.01
+    batch: 256
+    epochs: 16
+  cv:
+    folds: 5
+    frac: 0.2
+    samples: 10
+    n_jobs: 1

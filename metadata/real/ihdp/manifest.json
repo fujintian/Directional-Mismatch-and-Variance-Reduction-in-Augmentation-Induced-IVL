@@ -1,0 +1,22 @@
+{
+  "dataset": "IHDP NPCI 100 replications",
+  "train_sha256": "750697c71b4f8d7a3aafff771b56a4ac4cd83ec649bf69afb04f8a5aee41a240",
+  "test_sha256": "a70a8acbcc4e8deb677cc9bf9e9dabeb17caaa37cdbb1d7ba06be7ffb929c41c",
+  "main_replications": 100,
+  "direction_replications": 100,
+  "alpha": 0.1,
+  "gamma": 1.0,
+  "kappa": 2.0,
+  "confounder_shift": 0.8,
+  "noise_std": 0.3,
+  "theta_grid": [
+    0.0,
+    0.39269908169872414,
+    0.7853981633974483,
+    1.1780972450961724,
+    1.5707963267948966
+  ],
+  "causal_target": "beta'x, with beta taken from each replication's exactly linear IHDP mu1 surface",
+  "hidden_confounder": "latent factor that shifts the real 25-dimensional IHDP covariates and the outcome",
+  "safe_augmentation": "translation in the null space of beta"
+}
